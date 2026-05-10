@@ -1,0 +1,162 @@
+{
+  "zones": {
+    "A_dingin": {
+      "label": "Zona A — Dingin",
+      "target_temp": -10.0,
+      "tolerance": 2.0
+    },
+    "B_beku": {
+      "label": "Zona B — Beku",
+      "target_temp": -15.0,
+      "tolerance": 2.0
+    },
+    "C_farmasi": {
+      "label": "Zona C — Farmasi",
+      "target_temp": -25.0,
+      "tolerance": 3.0
+    },
+    "D_kering": {
+      "label": "Zona D — Kering",
+      "target_temp": 24.0,
+      "tolerance": 5.0
+    },
+    "staging": {
+      "label": "Staging Area",
+      "target_temp": 15.0,
+      "tolerance": 10.0
+    }
+  },
+  "products": {
+    "A_dingin": [
+      {
+        "batch": "AY-2291",
+        "name": "Ayam Beku Premium",
+        "weight_kg": 45.2,
+        "expired_hours": 480.0,
+        "rack": "A01",
+        "received_seq": 1,
+        "status": "NORMAL",
+        "price_per_kg": 50000
+      },
+      {
+        "batch": "AY-2292",
+        "name": "Ayam Beku Grade A",
+        "weight_kg": 38.5,
+        "expired_hours": 420.0,
+        "rack": "A02",
+        "received_seq": 2,
+        "status": "NORMAL",
+        "price_per_kg": 50000
+      }
+    ],
+    "B_beku": [
+      {
+        "batch": "IK-3341",
+        "name": "Ikan Tuna Segar",
+        "weight_kg": 52.0,
+        "expired_hours": 360.0,
+        "rack": "B01",
+        "received_seq": 3,
+        "status": "NORMAL",
+        "price_per_kg": 50000
+      },
+      {
+        "batch": "ES-7701",
+        "name": "Es Krim Vanilla",
+        "weight_kg": 28.3,
+        "expired_hours": 1200.0,
+        "rack": "B02",
+        "received_seq": 4,
+        "status": "NORMAL",
+        "price_per_kg": 50000
+      },
+      {
+        "batch": "AY-2179",
+        "name": "Ayam Beku",
+        "weight_kg": 25.0,
+        "expired_hours": 720.0,
+        "rack": "A01",
+        "received_seq": 8,
+        "status": "NORMAL",
+        "price_per_kg": 50000
+      }
+    ],
+    "C_farmasi": [
+      {
+        "batch": "VK-0089",
+        "name": "Vaksin BCG",
+        "weight_kg": 2.5,
+        "expired_hours": 720.0,
+        "rack": "C01",
+        "received_seq": 5,
+        "status": "NORMAL",
+        "price_per_kg": 50000
+      }
+    ],
+    "D_kering": [
+      {
+        "batch": "SK-1102",
+        "name": "Susu UHT Full Cream",
+        "weight_kg": 120.0,
+        "expired_hours": 240.0,
+        "rack": "D01",
+        "received_seq": 6,
+        "status": "NORMAL",
+        "price_per_kg": 50000
+      },
+      {
+        "batch": "SK-1103",
+        "name": "Susu UHT Low Fat",
+        "weight_kg": 95.5,
+        "expired_hours": 264.0,
+        "rack": "D02",
+        "received_seq": 7,
+        "status": "NORMAL",
+        "price_per_kg": 50000
+      }
+    ],
+    "staging": []
+  },
+  "alerts": [
+    {
+      "id": "A_dingin",
+      "zone_id": "A_dingin",
+      "message": "Zona A — Dingin berada pada -0.5°C (WARNING).",
+      "level": "MED",
+      "created_at": null,
+      "status": "resolved"
+    },
+    {
+      "id": "D_kering",
+      "zone_id": "D_kering",
+      "message": "Zona D — Kering berada pada 33.3°C (WARNING).",
+      "level": "MED",
+      "created_at": null,
+      "status": "resolved"
+    },
+    {
+      "id": "C_farmasi",
+      "zone_id": "C_farmasi",
+      "message": "Zona C — Farmasi berada pada 8.3°C (WARNING).",
+      "level": "MED",
+      "created_at": null,
+      "status": "resolved"
+    },
+    {
+      "id": "product:AY-2291",
+      "zone_id": "A_dingin",
+      "message": "Zona A — Dingin berada pada 4.8°C (WARNING).",
+      "level": "MED",
+      "created_at": null,
+      "status": "resolved"
+    },
+    {
+      "id": "product:IK-3341",
+      "zone_id": "B_beku",
+      "message": "Zona B — Beku berada pada -12.1°C (WARNING).",
+      "level": "MED",
+      "status": "resolved",
+      "resolved_at": "2026-05-10T15:43:06"
+    }
+  ]
+}
